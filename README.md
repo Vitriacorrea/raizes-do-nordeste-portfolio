@@ -2,7 +2,7 @@
 
 > **Versão de portfólio — derivada do [projeto acadêmico original](https://github.com/Vitriacorrea/raizes-do-nordeste-qa), revisão [0f60a53](https://github.com/Vitriacorrea/raizes-do-nordeste-qa/commit/0f60a53f2d29e403d791ab871295429053149eb1).** O [histórico completo de desenvolvimento](https://github.com/Vitriacorrea/raizes-do-nordeste-qa/commits/main/), incluindo registros de assistência de IA, permanece no repositório original, que é a referência para a entrega acadêmica. Esta cópia inicia uma nova linha de manutenção profissional; as evidências abaixo são registros importados, não novas execuções.
 
-[**Abrir demonstração**](https://vitriacorrea.github.io/raizes-do-nordeste-qa/) · [Matriz de testes](docs/cenarios.md) · [Relatório da suíte](evidencias/2026-12-15/regressao.json) · [Código dos testes](tests/checkout.cjs)
+[**Abrir demonstração**](https://vitriacorrea.github.io/raizes-do-nordeste-portfolio/) · [Matriz de testes](docs/cenarios.md) · [Relatório da suíte](evidencias/2026-12-15/regressao.json) · [Código dos testes](tests/checkout.cjs)
 
 **O que acontece com o estoque quando o cliente tenta pagar de novo?** Este laboratório testa o checkout de uma rede fictícia de franquias. O fluxo permite simular uma falha, repetir a transação e conferir se houve apenas uma baixa de estoque.
 
@@ -23,7 +23,7 @@ Capturas de sessões independentes com um cuscuz em Recife. Os identificadores m
 
 ### Reproduza o caso CT-04
 
-1. Abra a [demonstração](https://vitriacorrea.github.io/raizes-do-nordeste-qa/), selecione **Recife** e adicione um cuscuz recheado.
+1. Abra a [demonstração](https://vitriacorrea.github.io/raizes-do-nordeste-portfolio/), selecione **Recife** e adicione um cuscuz recheado.
 2. Clique em **Ir para pagamento**, escolha **Falha 504 e recuperação** e confirme.
 3. Clique em **Repetir mesma transação** e consulte os logs da sessão.
 
